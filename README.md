@@ -27,7 +27,7 @@ Get up and running in 3 minutes:
 
 ```r
 # 1. Clone the repository
-git clone https://github.com/Pavanateja2007-aiml/Programming-With-R.git
+git clone https://github.com/GOWTHAMGONGADA/r-language.git
 cd Programming-With-R
 
 # 2. Install all dependencies
@@ -145,7 +145,7 @@ Programming-With-R/
 #### Step 1: Clone the Repository
 
 ```bash
-git clone https://github.com/Pavanateja2007-aiml/Programming-With-R.git
+git clone https://github.com/GOWTHAMGONGADA/r-language.git
 cd Programming-With-R
 ```
 
@@ -613,11 +613,11 @@ This project suite is provided as-is for **educational and professional purposes
 
 **Citation:**
 ```
-@github{PavanaTejaML2024,
+@github{GOWTHAMGONGADA,
   title={R Machine Learning Projects Suite},
-  author={Pavanateja2007-aiml},
+  author={GOWTHAMGONGADA}},
   year={2024},
-  url={https://github.com/Pavanateja2007-aiml/Programming-With-R}
+  url={https://github.com/GOWTHAMGONGADA/r-language}
 }
 ```
 
@@ -652,9 +652,9 @@ This project suite is provided as-is for **educational and professional purposes
 
 ## ⭐ Quick Links
 
-- 🔗 [GitHub Repository](https://github.com/Pavanateja2007-aiml/Programming-With-R)
-- 📧 [Issues & Discussions](https://github.com/Pavanateja2007-aiml/Programming-With-R/issues)
-- 💡 [Contribute](https://github.com/Pavanateja2007-aiml/Programming-With-R/pulls)
+- 🔗 [GitHub Repository](https://github.com/GOWTHAMGONGADA/r-language)
+- 📧 [Issues & Discussions](https://github.com/GOWTHAMGONGADA/r-language/issues)
+- 💡 [Contribute](https://github.com/GOWTHAMGONGADA/r-language/pulls)
 
 ---
 
@@ -662,7 +662,7 @@ This project suite is provided as-is for **educational and professional purposes
 
 ```bash
 # 1. Clone
-git clone https://github.com/Pavanateja2007-aiml/Programming-With-R.git
+git clone https://github.com/GOWTHAMGONGADA/r-language.git
 cd Programming-With-R
 
 # 2. Install packages (in R)
